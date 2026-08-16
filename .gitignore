@@ -1,0 +1,59 @@
+# ==============================
+# Environment & Secrets
+# ==============================
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+secrets/
+credentials/
+
+# ==============================
+# macOS
+# ==============================
+.DS_Store
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# ==============================
+# VS Code
+# ==============================
+.vscode/
+
+# ==============================
+# Logs & Temporary Files
+# ==============================
+*.log
+*.tmp
+*.temp
+
+# ==============================
+# Power BI
+# ==============================
+# Keep PBIX binaries out of Git unless intentionally managed
+*.pbix
+
+# ==============================
+# Temporary / Generated Data
+# ==============================
+11_Data/Sample/temp/
+
+# ==============================
+# OS / IDE Temporary Files
+# ==============================
+*.swp
+*.swo
+*~
+
+# Allow safe environment template
+!.env.example
