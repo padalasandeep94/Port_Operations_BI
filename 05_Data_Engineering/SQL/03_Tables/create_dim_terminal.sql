@@ -1,0 +1,4 @@
+CREATE TABLE dw.dim_terminal (
+    terminal_key INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    terminal_id VARCHAR(50) NOT NULL UNIQUE
+);

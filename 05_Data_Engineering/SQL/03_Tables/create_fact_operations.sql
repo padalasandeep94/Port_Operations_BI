@@ -1,0 +1,21 @@
+CREATE TABLE dw.fact_operations (
+    operation_key BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    operation_id VARCHAR(50) NOT NULL UNIQUE,
+    date_key INTEGER NOT NULL,
+    port_key INTEGER NOT NULL,
+    terminal_key INTEGER NOT NULL,
+    vessel_key INTEGER NOT NULL,
+    cargo_key INTEGER NOT NULL,
+    cargo_volume_mt NUMERIC,
+    berth_waiting_hours NUMERIC,
+    vessel_turnaround_hours NUMERIC,
+    delay_hours NUMERIC,
+    equipment_utlization_pct NUMERIC,
+    status VARCHAR(50),
+    last_updated TIMESTAMP,
+    CONSTRAINT fk_fact_date FOREIGN KEY (date_key) REFERENCES dw.dim_date(date_key),
+    CONSTRAINT fk_fact_port FOREIGN KEY (port_key) REFERENCES dw.dim_port(port_key),
+    CONSTRAINT fk_fact_terminal FOREIGN KEY (terminal_key) REFERENCES dw.dim_terminal(terminal_key),
+    CONSTRAINT fk_fact_vessel FOREIGN KEY (vessel_key) REFERENCES dw.dim_vessel(vessel_key),
+    CONSTRAINT fk_fact_cargo FOREIGN KEY (cargo_key) REFERENCES dw.dim_cargo(cargo_key)
+);

@@ -1,0 +1,4 @@
+CREATE TABLE dw.dim_vessel (
+    vessel_key INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    vessel_id VARCHAR(50) NOT NULL UNIQUE
+);

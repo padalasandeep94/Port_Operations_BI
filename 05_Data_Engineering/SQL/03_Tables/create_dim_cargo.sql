@@ -1,0 +1,4 @@
+CREATE TABLE dw.dim_cargo (
+    cargo_key INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    cargo_type VARCHAR(50) NOT NULL UNIQUE
+);
